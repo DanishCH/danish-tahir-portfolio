@@ -7,8 +7,8 @@ export default {
 
   // Numbers on the cards. An empty one shows 00+ until the real number is known.
   years: '04+',
-  clients: '1000+',
-  projects: '100+',
+  clients: '500+',
+  projects: '700+',
 
   // false hides the whole testimonials section, for example until real reviews arrive.
   reviews: true,
